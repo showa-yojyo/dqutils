@@ -140,6 +140,13 @@ python -m dqutils.dq6.disasm
 
 TBW
 
+## Project Maintenance
+
+The project maintainer may respond slowly to issues, pull requests, and other
+feedback. Due to personal circumstances, a response may be significantly
+delayed or may not be possible. Please do not interpret silence as acceptance
+or rejection of a proposal.
+
 ## License
 
 See the `LICENSE` file under the installation directory.
